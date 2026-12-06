@@ -51,6 +51,15 @@ h2{font-size:clamp(1.9rem,4vw,2.7rem);line-height:1.15;letter-spacing:-.035em;ma
 footer{border-top:1px solid var(--line);padding:26px 0;color:var(--muted);font-size:.88rem}.foot{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
 @media(max-width:800px){.hero{grid-template-columns:1fr;gap:30px;padding:65px 0 48px}.profile{max-width:500px}.skill-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.nav{gap:12px;font-size:.82rem}}
 @media(max-width:560px){nav{align-items:flex-start;flex-direction:column;padding:13px 0}.nav{padding-bottom:3px}.grid2,.quick{grid-template-columns:1fr}.skill-grid{grid-template-columns:1fr 1fr}.quick{gap:8px}.quick div{padding:12px}section{padding:52px 0}}
+.profile-photo {
+    width: 160px;
+    height: 160px;
+    object-fit: cover;
+    border-radius: 50%;
+    display: block;
+    margin: 20px auto;
+    border: 4px solid #ffffff;
+}
 </style>
 </head>
 <body>
@@ -82,6 +91,7 @@ footer{border-top:1px solid var(--line);padding:26px 0;color:var(--muted);font-s
 <section id="about">
 <div class="section-top"><div class="eyebrow">A little introduction</div><h2>About Me</h2><p>Learning today. Building for tomorrow.</p></div>
 <div class="card">
+<img src="faizan.jpg" alt="Faizan Raja" class="profile-photo">
 <p class="about-copy">My name is Faizan Raja, and I am pursuing a Bachelor of Computer Applications (BCA) at Integral University, Lucknow. I enjoy learning about computers and technology, exploring how digital products are made, and finding ways to improve my knowledge. I believe steady learning, patience and practical experience are important parts of building a meaningful career.</p>
 <p><strong>Based in:</strong> Siddharthnagar, Uttar Pradesh, India</p>
 <p><strong>What motivates me:</strong> My parents and the people who support and inspire me.</p>
