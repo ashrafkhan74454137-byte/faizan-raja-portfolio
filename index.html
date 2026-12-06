@@ -25,7 +25,16 @@ h1 span{background:linear-gradient(100deg,var(--blue),var(--cyan));-webkit-backg
 .btn.secondary{background:transparent;border:1px solid var(--line);color:var(--text)}
 .profile{position:relative;padding:30px;border:1px solid var(--line);border-radius:26px;background:linear-gradient(145deg,rgba(25,48,75,.94),rgba(16,29,48,.96));box-shadow:var(--shadow);overflow:hidden}
 .profile:after{content:"";position:absolute;width:190px;height:190px;border-radius:50%;background:#78baff16;right:-80px;top:-80px}
-.avatar{width:112px;height:112px;border-radius:30px;display:grid;place-items:center;background:linear-gradient(135deg,var(--blue),var(--cyan));color:#061321;font-size:2.5rem;font-weight:950;box-shadow:0 12px 35px #78baff22}
+.avatar {
+    width: 220px;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 18px;
+    display: block;
+    margin: 0 auto;
+    box-shadow: 0 12px 35px #78baff33;
+    border: 2px solid var(--blue);
+}
 .profile h2{margin:22px 0 2px;font-size:1.65rem}.role{color:var(--cyan);font-weight:700}.profile p{margin:8px 0;color:var(--muted)}
 .tags{display:flex;gap:8px;flex-wrap:wrap;margin-top:18px}.tag{border:1px solid var(--line);border-radius:99px;padding:5px 10px;color:var(--muted);font-size:.8rem}
 .quick{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:0 0 25px}
@@ -124,7 +133,7 @@ footer{border-top:1px solid var(--line);padding:26px 0;color:var(--muted);font-s
 <div class="actions"><a class="btn" href="#about">Discover my journey</a><a class="btn secondary" href="#connect">Connect with me</a></div>
 </div>
 <aside class="profile">
-<div class="avatar" aria-label="Faizan Raja initials">FR</div>
+<img src="faizan.jpg" alt="Faizan Raja" class="avatar">
 <h2>Faizan Raja</h2><div class="role">BCA Student · Aspiring Software Developer</div>
 <p>Integral University, Lucknow<br>Siddharthnagar, Uttar Pradesh</p>
 <div class="tags"><span class="tag">Technology</span><span class="tag">Continuous Learning</span><span class="tag">Software</span></div>
