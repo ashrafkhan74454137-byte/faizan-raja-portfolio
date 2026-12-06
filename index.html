@@ -65,30 +65,49 @@ footer{border-top:1px solid var(--line);padding:26px 0;color:var(--muted);font-s
     flex-direction: row-reverse;
     align-items: center;
     justify-content: space-between;
-    gap: 30px;
+    gap: 35px;
     padding: 30px;
+}
+.about-text {
+    flex: 1;
+    min-width: 0;
+}
+
+.about-text p {
+    line-height: 1.7;
+    margin-bottom: 15px;
+    text-align: left;
 }
 
 .about-copy {
-    flex: 1;
     text-align: left;
 }
-    @media (max-width: 700px) {
+
+.profile-photo {
+    width: 280px;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 10px !important;
+    display: block;
+    margin: 20px auto;
+    border: 3px solid #ffffff;
+}
+
+@media (max-width: 700px) {
     .about-layout {
         flex-direction: column;
-        text-align: center;
     }
 
     .profile-photo {
         width: 250px;
         height: 320px;
-        margin: 20px auto;
     }
 
-    .about-copy {
-        text-align: center;
+    .about-text {
+        width: 100%;
     }
 }
+    
 </style>
 </head>
 <body>
@@ -120,11 +139,16 @@ footer{border-top:1px solid var(--line);padding:26px 0;color:var(--muted);font-s
 <section id="about">
 <div class="section-top"><div class="eyebrow">A little introduction</div><h2>About Me</h2><p>Learning today. Building for tomorrow.</p></div>
 <div class="card about-layout">
-<img src="faizan.jpg" alt="Faizan Raja" class="profile-photo">
-<p class="about-copy">My name is Faizan Raja, and I am pursuing a Bachelor of Computer Applications (BCA) at Integral University, Lucknow. I enjoy learning about computers and technology, exploring how digital products are made, and finding ways to improve my knowledge. I believe steady learning, patience and practical experience are important parts of building a meaningful career.</p>
-<p><strong>Based in:</strong> Siddharthnagar, Uttar Pradesh, India</p>
-<p><strong>What motivates me:</strong> My parents and the people who support and inspire me.</p>
-<p><strong>My tagline:</strong> “Learn with purpose. Grow with consistency. Build with passion.”</p>
+    <img src="faizan.jpg" alt="Faizan Raja" class="profile-photo">
+
+    <div class="about-text">
+        <p class="about-copy">My name is Faizan Raja, and I am pursuing a Bachelor of Computer Applications (BCA) at Integral University, Lucknow. I enjoy learning about computers and technology, exploring how digital products are made, and finding ways to improve my knowledge. I believe steady learning, patience and practical experience are important parts of building a meaningful career.</p>
+
+        <p><strong>Based in:</strong> Siddharthnagar, Uttar Pradesh, India</p>
+
+        <p><strong>What motivates me:</strong> My parents and the people who support and inspire me.</p>
+
+        <p><strong>My tagline:</strong> “Learn with purpose. Grow with consistency. Build with passion.”</p>
 </div>
 </section>
 
