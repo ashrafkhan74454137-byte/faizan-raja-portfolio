@@ -60,6 +60,35 @@ footer{border-top:1px solid var(--line);padding:26px 0;color:var(--muted);font-s
     margin: 25px auto;
     border: 3px solid #ffffff;
 }
+    .about-layout {
+    display: flex;
+    flex-direction: row-reverse;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+    padding: 30px;
+}
+
+.about-copy {
+    flex: 1;
+    text-align: left;
+}
+    @media (max-width: 700px) {
+    .about-layout {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .profile-photo {
+        width: 250px;
+        height: 320px;
+        margin: 20px auto;
+    }
+
+    .about-copy {
+        text-align: center;
+    }
+}
 </style>
 </head>
 <body>
@@ -90,7 +119,7 @@ footer{border-top:1px solid var(--line);padding:26px 0;color:var(--muted);font-s
 
 <section id="about">
 <div class="section-top"><div class="eyebrow">A little introduction</div><h2>About Me</h2><p>Learning today. Building for tomorrow.</p></div>
-<div class="card">
+<div class="card about-layout">
 <img src="faizan.jpg" alt="Faizan Raja" class="profile-photo">
 <p class="about-copy">My name is Faizan Raja, and I am pursuing a Bachelor of Computer Applications (BCA) at Integral University, Lucknow. I enjoy learning about computers and technology, exploring how digital products are made, and finding ways to improve my knowledge. I believe steady learning, patience and practical experience are important parts of building a meaningful career.</p>
 <p><strong>Based in:</strong> Siddharthnagar, Uttar Pradesh, India</p>
